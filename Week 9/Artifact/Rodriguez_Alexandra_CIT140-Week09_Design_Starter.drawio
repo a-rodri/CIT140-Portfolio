@@ -1,0 +1,766 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram id="w09-0" name="01 Choice">
+    <mxGraphModel dx="1349" dy="946" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;" value="CIT 140 Week 9 — 01 Choice" vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;" value=" Archive Problem: Archive request can be handed to a runner before staff confirms its destination and reference code. This causes staff to spend time looking for request and asking for connections. &#xa;Boundary:  Retrieving archive information, payments and replacing archive machinery are outside design. Route for receiving a request at service desk through delivery goes to correct keeper or returned to requester for clarification. " vertex="1">
+          <mxGeometry height="130" width="1000" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-14" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="" vertex="1">
+          <mxGeometry height="379" width="1020" x="50" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-15" parent="pb7aeMOUxPuCIzbraOmO-14" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="102" width="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-16" parent="pb7aeMOUxPuCIzbraOmO-15" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="102" width="235" as="geometry">
+            <mxRectangle height="102" width="235" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-17" parent="pb7aeMOUxPuCIzbraOmO-15" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Requirements" vertex="1">
+          <mxGeometry height="102" width="332" x="235" as="geometry">
+            <mxRectangle height="102" width="332" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-18" parent="pb7aeMOUxPuCIzbraOmO-15" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Practical Limits" vertex="1">
+          <mxGeometry height="102" width="313" x="567" as="geometry">
+            <mxRectangle height="102" width="313" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-19" parent="pb7aeMOUxPuCIzbraOmO-15" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Tradeoff&amp;nbsp;" vertex="1">
+          <mxGeometry height="102" width="140" x="880" as="geometry">
+            <mxRectangle height="102" width="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-20" parent="pb7aeMOUxPuCIzbraOmO-14" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="138" width="1020" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-21" parent="pb7aeMOUxPuCIzbraOmO-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="A: Improve the existing register&amp;nbsp;" vertex="1">
+          <mxGeometry height="138" width="235" as="geometry">
+            <mxRectangle height="138" width="235" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-22" parent="pb7aeMOUxPuCIzbraOmO-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="-retain spreadsheet and paper handoff&lt;div&gt;-have explicit fields, staff checks, status rules, and clear deliver acknowledgement&lt;/div&gt;" vertex="1">
+          <mxGeometry height="138" width="332" x="235" as="geometry">
+            <mxRectangle height="138" width="332" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-23" parent="pb7aeMOUxPuCIzbraOmO-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="-service must continue during any future transition&amp;nbsp;&lt;div&gt;-existing directory remains the reference source&lt;/div&gt;&lt;div&gt;-contact details stay at desk&amp;nbsp;&lt;/div&gt;&lt;div&gt;-no cost, time-saving measurement, vendor contract or automatic directory integration has been supplied&lt;/div&gt;" vertex="1">
+          <mxGeometry height="138" width="313" x="567" as="geometry">
+            <mxRectangle height="138" width="313" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-24" parent="pb7aeMOUxPuCIzbraOmO-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&amp;nbsp;- may slow down process with constant checks and updates&amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="138" width="140" x="880" as="geometry">
+            <mxRectangle height="138" width="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-25" parent="pb7aeMOUxPuCIzbraOmO-14" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="139" width="1020" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-26" parent="pb7aeMOUxPuCIzbraOmO-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="B: Propose a small request interface&amp;nbsp;" vertex="1">
+          <mxGeometry height="139" width="235" as="geometry">
+            <mxRectangle height="139" width="235" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-27" parent="pb7aeMOUxPuCIzbraOmO-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="-show a form, review/status view and correction state backed by shared request record&lt;div&gt;-require implementation, training, and support that have not been approved yet&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139" width="332" x="235" as="geometry">
+            <mxRectangle height="139" width="332" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-28" parent="pb7aeMOUxPuCIzbraOmO-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="-users must understand instructions without color alone&lt;div&gt;-keyboard access is needed for any interface&lt;/div&gt;&lt;div&gt;-no cost, time-saving measurement, vendor contract or automatic directory integration has been supplied&lt;/div&gt;&lt;div&gt;-service must continue during any future transition&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139" width="313" x="567" as="geometry">
+            <mxRectangle height="139" width="313" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-29" parent="pb7aeMOUxPuCIzbraOmO-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="- would require time to get used to new system" vertex="1">
+          <mxGeometry height="139" width="140" x="880" as="geometry">
+            <mxRectangle height="139" width="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pb7aeMOUxPuCIzbraOmO-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=none;align=left;verticalAlign=top;rounded=0;strokeWidth=1;perimeterSpacing=0;imageVerticalAlign=top;horizontal=1;" value="Chosen Approach:&amp;nbsp; The approach I have chosen is option B, proposing a small request interface.&amp;nbsp; I believe this may be the best choice in streamlining communication between everyone and making the process simpler as the the form would always be reliable to have as a source to look back on.&amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="120" width="970" x="50" y="660" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="w09-1" name="02 Design">
+    <mxGraphModel dx="1751" dy="1228" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;" value="CIT 140 Week 9 — 02 Design" vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="K-FGcg06avCXd-EVixFK-8" edge="1" parent="1" source="8_TNqsAhBctl_2jfMuB4-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="K-FGcg06avCXd-EVixFK-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="K-FGcg06avCXd-EVixFK-9" connectable="0" parent="K-FGcg06avCXd-EVixFK-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="fill out form to submit request" vertex="1">
+          <mxGeometry relative="1" x="-0.3725" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fUPmmH-5CkbHqoMV3izR-1" edge="1" parent="1" source="8_TNqsAhBctl_2jfMuB4-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="K-FGcg06avCXd-EVixFK-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="40" y="193" />
+              <mxPoint x="40" y="313" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fUPmmH-5CkbHqoMV3izR-2" connectable="0" parent="fUPmmH-5CkbHqoMV3izR-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Correction&lt;div&gt;Route:&lt;/div&gt;&lt;div&gt;Resubmit&amp;nbsp;&lt;/div&gt;&lt;div&gt;F&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;orm with&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;correct&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;information&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0358" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8_TNqsAhBctl_2jfMuB4-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="requester&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="80" x="110" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="Knrp_GmiNJurYHBXmcAJ-2" edge="1" parent="1" source="8_TNqsAhBctl_2jfMuB4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8_TNqsAhBctl_2jfMuB4-8">
+          <mxGeometry relative="1" x="0.0535" as="geometry">
+            <Array as="points">
+              <mxPoint x="432.4" y="450" />
+              <mxPoint x="320" y="450" />
+            </Array>
+            <mxPoint x="462.42640687119285" y="261.2842712474619" as="sourcePoint" />
+            <mxPoint x="350" y="403" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="K-FGcg06avCXd-EVixFK-1" connectable="0" parent="Knrp_GmiNJurYHBXmcAJ-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="row number&amp;nbsp;&lt;div&gt;identifies entry&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2467" y="1" as="geometry">
+            <mxPoint y="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8_TNqsAhBctl_2jfMuB4-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="shared spreadsheet register" vertex="1">
+          <mxGeometry height="80" width="120" x="330" y="183" as="geometry" />
+        </mxCell>
+        <mxCell id="GFtPifYGl706SLWjubLd-10" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.664;exitY=0.009;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitPerimeter=0;">
+          <mxGeometry relative="1" x="0.0157" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.7" y="369.46" />
+              <mxPoint x="347.6" y="369.46" />
+            </Array>
+            <mxPoint x="279.67999999999995" y="492.00000000000006" as="sourcePoint" />
+            <mxPoint x="347.57359312880715" y="250.7442712474619" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ArbQVMs5TTuFo0xRoFfK-1" connectable="0" parent="GFtPifYGl706SLWjubLd-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="record request&amp;nbsp;&lt;div&gt;into shared&lt;div&gt;register&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1072" y="5" as="geometry">
+            <mxPoint x="35" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GFtPifYGl706SLWjubLd-15" edge="1" parent="1" source="8_TNqsAhBctl_2jfMuB4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="K-FGcg06avCXd-EVixFK-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="433" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="K-FGcg06avCXd-EVixFK-2" connectable="0" parent="GFtPifYGl706SLWjubLd-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="fill out shared&amp;nbsp;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;request record&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;with request info&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0148" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlOVpBkJp53Ov8upMTXh-4" edge="1" parent="1" source="8_TNqsAhBctl_2jfMuB4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8_TNqsAhBctl_2jfMuB4-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rlOVpBkJp53Ov8upMTXh-5" connectable="0" parent="rlOVpBkJp53Ov8upMTXh-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Correction Route:&lt;div&gt;ask for&lt;/div&gt;&lt;div&gt;&amp;nbsp;clarification&amp;nbsp;&lt;/div&gt;&lt;div&gt;on data&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0483" y="2" as="geometry">
+            <mxPoint x="22" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlOVpBkJp53Ov8upMTXh-8" edge="1" parent="1" source="8_TNqsAhBctl_2jfMuB4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="K-FGcg06avCXd-EVixFK-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rlOVpBkJp53Ov8upMTXh-9" connectable="0" parent="rlOVpBkJp53Ov8upMTXh-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Correction Route: Update&amp;nbsp;&lt;div&gt;record with new info&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1906" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8_TNqsAhBctl_2jfMuB4-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Desk Clerk" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="GFtPifYGl706SLWjubLd-18" edge="1" parent="1" source="K-FGcg06avCXd-EVixFK-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8_TNqsAhBctl_2jfMuB4-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="433" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlOVpBkJp53Ov8upMTXh-1" connectable="0" parent="GFtPifYGl706SLWjubLd-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="runner&amp;nbsp;&lt;div&gt;gets&amp;nbsp;&lt;/div&gt;&lt;div&gt;necessary&lt;/div&gt;&lt;div&gt;information&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2523" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GFtPifYGl706SLWjubLd-19" edge="1" parent="1" source="8_TNqsAhBctl_2jfMuB4-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8_TNqsAhBctl_2jfMuB4-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J4vn3keZLECSY9TrS7kV-2" connectable="0" parent="GFtPifYGl706SLWjubLd-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="choose destination&amp;nbsp;&lt;div&gt;from record&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0533" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8_TNqsAhBctl_2jfMuB4-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="runner" vertex="1">
+          <mxGeometry height="60" width="120" x="630" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="J4vn3keZLECSY9TrS7kV-4" edge="1" parent="1" source="8_TNqsAhBctl_2jfMuB4-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GFtPifYGl706SLWjubLd-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8_TNqsAhBctl_2jfMuB4-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="destination keeper&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="875" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="zpwb4yNhrpi2lJY-hnQl-1" edge="1" parent="1" source="GFtPifYGl706SLWjubLd-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GFtPifYGl706SLWjubLd-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="313" />
+              <mxPoint x="1060" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zpwb4yNhrpi2lJY-hnQl-2" connectable="0" parent="zpwb4yNhrpi2lJY-hnQl-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="no" vertex="1">
+          <mxGeometry relative="1" x="-0.0325" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J4vn3keZLECSY9TrS7kV-5" edge="1" parent="1" source="GFtPifYGl706SLWjubLd-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="K-FGcg06avCXd-EVixFK-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J4vn3keZLECSY9TrS7kV-8" connectable="0" parent="J4vn3keZLECSY9TrS7kV-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Correction Route:&lt;div&gt;yes, update shared request record&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.228" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J4vn3keZLECSY9TrS7kV-10" edge="1" parent="1" source="GFtPifYGl706SLWjubLd-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="8_TNqsAhBctl_2jfMuB4-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="600" />
+              <mxPoint x="260" y="600" />
+            </Array>
+            <mxPoint x="580" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J4vn3keZLECSY9TrS7kV-11" connectable="0" parent="J4vn3keZLECSY9TrS7kV-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div&gt;&lt;div&gt;Correction Route:&lt;/div&gt;&lt;/div&gt;&lt;div&gt;yes&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1938" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GFtPifYGl706SLWjubLd-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="is info incorrect or missing?" vertex="1">
+          <mxGeometry height="80" width="110" x="950" y="233" as="geometry" />
+        </mxCell>
+        <mxCell id="GFtPifYGl706SLWjubLd-12" edge="1" parent="1" source="GFtPifYGl706SLWjubLd-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="K-FGcg06avCXd-EVixFK-7">
+          <mxGeometry relative="1" x="-0.4615" as="geometry">
+            <mxPoint x="210" y="513" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GFtPifYGl706SLWjubLd-13" connectable="0" parent="GFtPifYGl706SLWjubLd-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="someone from department sends status update to form&amp;nbsp;" vertex="1">
+          <mxGeometry relative="1" x="-0.5094" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GFtPifYGl706SLWjubLd-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Record Destination&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="120" x="870" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="K-FGcg06avCXd-EVixFK-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Shared request record&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="120" x="440" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="K-FGcg06avCXd-EVixFK-10" edge="1" parent="1" source="K-FGcg06avCXd-EVixFK-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.749;exitY=1.04;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitPerimeter=0;" target="8_TNqsAhBctl_2jfMuB4-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zpwb4yNhrpi2lJY-hnQl-4" connectable="0" parent="K-FGcg06avCXd-EVixFK-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="form&lt;div&gt;&amp;nbsp;sent to&amp;nbsp;&lt;/div&gt;&lt;div&gt;desk clerk&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2782" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlOVpBkJp53Ov8upMTXh-6" edge="1" parent="1" source="K-FGcg06avCXd-EVixFK-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8_TNqsAhBctl_2jfMuB4-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rlOVpBkJp53Ov8upMTXh-7" connectable="0" parent="rlOVpBkJp53Ov8upMTXh-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Correction Route:&lt;br&gt;Resubmitted form&lt;div&gt;with correct info&lt;/div&gt;&lt;div&gt;sent to&amp;nbsp;&lt;/div&gt;&lt;div&gt;desk clerk&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1583" y="3" as="geometry">
+            <mxPoint x="27" y="84" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="K-FGcg06avCXd-EVixFK-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Form&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="283" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="w09-2" name="03 Traceability">
+    <mxGraphModel dx="1298" dy="1269" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;" value="CIT 140 Week 9 — 03 Traceability" vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;" value="For EACH AR-01 through AR-06: source / design element or page / reason / proposed check. Explain current vs proposed, data quality and role access." vertex="1">
+          <mxGeometry height="130" width="1000" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-1" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="600" width="970" x="50" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-2" parent="fY4IbcatAfyBDBfrfIja-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="85" width="970" as="geometry" />
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-3" parent="fY4IbcatAfyBDBfrfIja-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="85" width="162" as="geometry">
+            <mxRectangle height="85" width="162" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-4" parent="fY4IbcatAfyBDBfrfIja-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Source&amp;nbsp;" vertex="1">
+          <mxGeometry height="85" width="198" x="162" as="geometry">
+            <mxRectangle height="85" width="198" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-5" parent="fY4IbcatAfyBDBfrfIja-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Design Element/Page" vertex="1">
+          <mxGeometry height="85" width="147" x="360" as="geometry">
+            <mxRectangle height="85" width="147" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-6" parent="fY4IbcatAfyBDBfrfIja-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Reason" vertex="1">
+          <mxGeometry height="85" width="225" x="507" as="geometry">
+            <mxRectangle height="85" width="225" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-7" parent="fY4IbcatAfyBDBfrfIja-2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Proposed Check&amp;nbsp;" vertex="1">
+          <mxGeometry height="85" width="238" x="732" as="geometry">
+            <mxRectangle height="85" width="238" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-8" parent="fY4IbcatAfyBDBfrfIja-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="87" width="970" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-9" parent="fY4IbcatAfyBDBfrfIja-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="AR-01" vertex="1">
+          <mxGeometry height="87" width="162" as="geometry">
+            <mxRectangle height="87" width="162" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-10" parent="fY4IbcatAfyBDBfrfIja-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Desk Clerk" vertex="1">
+          <mxGeometry height="87" width="198" x="162" as="geometry">
+            <mxRectangle height="87" width="198" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-11" parent="fY4IbcatAfyBDBfrfIja-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=11;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;W09-S02/S01&lt;/font&gt;" vertex="1">
+          <mxGeometry height="87" width="147" x="360" as="geometry">
+            <mxRectangle height="87" width="147" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-12" parent="fY4IbcatAfyBDBfrfIja-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Each request has ID and record of requester, contact, reference, destination and summary" vertex="1">
+          <mxGeometry height="87" width="225" x="507" as="geometry">
+            <mxRectangle height="87" width="225" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-13" parent="fY4IbcatAfyBDBfrfIja-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Staff can use ID to find same request after handoff since N01 has all six fields" vertex="1">
+          <mxGeometry height="87" width="238" x="732" as="geometry">
+            <mxRectangle height="87" width="238" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-14" parent="fY4IbcatAfyBDBfrfIja-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="85" width="970" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-15" parent="fY4IbcatAfyBDBfrfIja-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="AR-02" vertex="1">
+          <mxGeometry height="85" width="162" as="geometry">
+            <mxRectangle height="85" width="162" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-16" parent="fY4IbcatAfyBDBfrfIja-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Desk Clerk&amp;nbsp;" vertex="1">
+          <mxGeometry height="85" width="198" x="162" as="geometry">
+            <mxRectangle height="85" width="198" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-17" parent="fY4IbcatAfyBDBfrfIja-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="W09-S02/S01" vertex="1">
+          <mxGeometry height="85" width="147" x="360" as="geometry">
+            <mxRectangle height="85" width="147" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-18" parent="fY4IbcatAfyBDBfrfIja-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Check required information and reference-to-destination directory before dispatch. Missing information goes to clarification&amp;nbsp;" vertex="1">
+          <mxGeometry height="85" width="225" x="507" as="geometry">
+            <mxRectangle height="85" width="225" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-19" parent="fY4IbcatAfyBDBfrfIja-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Show next action and how correction is recorded &amp;nbsp;" vertex="1">
+          <mxGeometry height="85" width="238" x="732" as="geometry">
+            <mxRectangle height="85" width="238" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-20" parent="fY4IbcatAfyBDBfrfIja-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="86" width="970" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-21" parent="fY4IbcatAfyBDBfrfIja-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="AR-03" vertex="1">
+          <mxGeometry height="86" width="162" as="geometry">
+            <mxRectangle height="86" width="162" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-22" parent="fY4IbcatAfyBDBfrfIja-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Runner and Destination Keeper" vertex="1">
+          <mxGeometry height="86" width="198" x="162" as="geometry">
+            <mxRectangle height="86" width="198" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-23" parent="fY4IbcatAfyBDBfrfIja-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="W09-S02/S03" vertex="1">
+          <mxGeometry height="86" width="147" x="360" as="geometry">
+            <mxRectangle height="86" width="147" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-24" parent="fY4IbcatAfyBDBfrfIja-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="handoffs identifies next role and destination and receiving keeper acknowledges receipt" vertex="1">
+          <mxGeometry height="86" width="225" x="507" as="geometry">
+            <mxRectangle height="86" width="225" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-25" parent="fY4IbcatAfyBDBfrfIja-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Reviewer can follow N01 from desk to runner to East Records and locate the acknlowdgement" vertex="1">
+          <mxGeometry height="86" width="238" x="732" as="geometry">
+            <mxRectangle height="86" width="238" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-26" parent="fY4IbcatAfyBDBfrfIja-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="85" width="970" y="343" as="geometry" />
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-27" parent="fY4IbcatAfyBDBfrfIja-26" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="AR-04" vertex="1">
+          <mxGeometry height="85" width="162" as="geometry">
+            <mxRectangle height="85" width="162" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-28" parent="fY4IbcatAfyBDBfrfIja-26" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Iona- archive service lead" vertex="1">
+          <mxGeometry height="85" width="198" x="162" as="geometry">
+            <mxRectangle height="85" width="198" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-29" parent="fY4IbcatAfyBDBfrfIja-26" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="W09-S02/S01" vertex="1">
+          <mxGeometry height="85" width="147" x="360" as="geometry">
+            <mxRectangle height="85" width="147" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-30" parent="fY4IbcatAfyBDBfrfIja-26" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="show request status and record who changed it and when, and keep record of clarification history" vertex="1">
+          <mxGeometry height="85" width="225" x="507" as="geometry">
+            <mxRectangle height="85" width="225" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-31" parent="fY4IbcatAfyBDBfrfIja-26" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="design distinguishes between clarification, ready, delivery, and received. E01 keeps original records and corrected details" vertex="1">
+          <mxGeometry height="85" width="238" x="732" as="geometry">
+            <mxRectangle height="85" width="238" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-32" parent="fY4IbcatAfyBDBfrfIja-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="87" width="970" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-33" parent="fY4IbcatAfyBDBfrfIja-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="AR-05" vertex="1">
+          <mxGeometry height="87" width="162" as="geometry">
+            <mxRectangle height="87" width="162" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-34" parent="fY4IbcatAfyBDBfrfIja-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Iona and desk clerk&amp;nbsp;" vertex="1">
+          <mxGeometry height="87" width="198" x="162" as="geometry">
+            <mxRectangle height="87" width="198" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-35" parent="fY4IbcatAfyBDBfrfIja-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="W09-S02/S03" vertex="1">
+          <mxGeometry height="87" width="147" x="360" as="geometry">
+            <mxRectangle height="87" width="147" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-36" parent="fY4IbcatAfyBDBfrfIja-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="limit requester contact details to desk role. give runner only the information needed for delivery&amp;nbsp;" vertex="1">
+          <mxGeometry height="87" width="225" x="507" as="geometry">
+            <mxRectangle height="87" width="225" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-37" parent="fY4IbcatAfyBDBfrfIja-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Label information available to each role. Runner&#39;s view excludes requester contact details." vertex="1">
+          <mxGeometry height="87" width="238" x="732" as="geometry">
+            <mxRectangle height="87" width="238" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-38" parent="fY4IbcatAfyBDBfrfIja-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="85" width="970" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-39" parent="fY4IbcatAfyBDBfrfIja-38" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="AR-06" vertex="1">
+          <mxGeometry height="85" width="162" as="geometry">
+            <mxRectangle height="85" width="162" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-40" parent="fY4IbcatAfyBDBfrfIja-38" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Desk and runner representatives" vertex="1">
+          <mxGeometry height="85" width="198" x="162" as="geometry">
+            <mxRectangle height="85" width="198" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-41" parent="fY4IbcatAfyBDBfrfIja-38" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="W09-S02/S04" vertex="1">
+          <mxGeometry height="85" width="147" x="360" as="geometry">
+            <mxRectangle height="85" width="147" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-42" parent="fY4IbcatAfyBDBfrfIja-38" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="use plain labels, legible text, and written status/error messages. Interface supports keyboard navigation" vertex="1">
+          <mxGeometry height="85" width="225" x="507" as="geometry">
+            <mxRectangle height="85" width="225" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fY4IbcatAfyBDBfrfIja-43" parent="fY4IbcatAfyBDBfrfIja-38" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Reviewer can read route and error without color. Prototypes labels control order and process model describes how staff receive accessible instructions" vertex="1">
+          <mxGeometry height="85" width="238" x="732" as="geometry">
+            <mxRectangle height="85" width="238" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="w09-3" name="04 Walkthroughs">
+    <mxGraphModel dx="474" dy="462" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;" value="CIT 140 Week 9 — 04 Walkthroughs" vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mfurZXdsX-aE3pLqQg6G-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=17;fontStyle=4" value="N01 - Complete Request for Normal Walthrough" vertex="1">
+          <mxGeometry height="50" width="370" x="30" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-6" edge="1" parent="1" source="HEhSrfVNr1SHsclkyuVQ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="0ZUF8YPmFYdYbmGHMxDf-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-7" connectable="0" parent="p_5kWy9PeSE7kNdCEd2V-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 4:&amp;nbsp;&lt;div&gt;choose&amp;nbsp;&lt;div&gt;destination&amp;nbsp;&lt;/div&gt;&lt;div&gt;from slip:&lt;/div&gt;&lt;div&gt;East Records&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2528" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HEhSrfVNr1SHsclkyuVQ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="runner" vertex="1">
+          <mxGeometry height="60" width="120" x="497" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-7" edge="1" parent="1" source="0ZUF8YPmFYdYbmGHMxDf-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="0ZUF8YPmFYdYbmGHMxDf-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-11" connectable="0" parent="0ZUF8YPmFYdYbmGHMxDf-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 1:&lt;div&gt;give request Q-241&lt;div&gt;slip&amp;nbsp; to send to desk&amp;nbsp; mailbox T-14&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1138" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Requester: Tessa Rowe&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="80" x="59" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-4" edge="1" parent="1" source="0ZUF8YPmFYdYbmGHMxDf-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HEhSrfVNr1SHsclkyuVQ-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-5" connectable="0" parent="p_5kWy9PeSE7kNdCEd2V-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 3:&amp;nbsp;&lt;div&gt;marks with seal and&amp;nbsp;&lt;div&gt;put into tray&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0346" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-8" edge="1" parent="1" source="0ZUF8YPmFYdYbmGHMxDf-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="0ZUF8YPmFYdYbmGHMxDf-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-9" connectable="0" parent="p_5kWy9PeSE7kNdCEd2V-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="updates a free-text status&amp;nbsp;&lt;div&gt;when someone reports delivery&lt;/div&gt;&lt;div&gt;or return&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2254" y="-5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Desk clerk&amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="242" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=17;fontStyle=4" value="E01: Incomplete request for your exception walkthrough" vertex="1">
+          <mxGeometry height="50" width="434" x="40" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-12" edge="1" parent="1" source="0ZUF8YPmFYdYbmGHMxDf-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="0ZUF8YPmFYdYbmGHMxDf-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-13" connectable="0" parent="p_5kWy9PeSE7kNdCEd2V-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;font-size: 12px; white-space: normal;&quot;&gt;row number&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px; white-space: normal;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;font-size: 12px; white-space: normal; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;dentifies entry:&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px; white-space: normal; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;CK-042&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.197" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="spreadsheet reigster" vertex="1">
+          <mxGeometry height="80" width="120" x="292" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-9" edge="1" parent="1" source="0ZUF8YPmFYdYbmGHMxDf-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="0ZUF8YPmFYdYbmGHMxDf-8">
+          <mxGeometry relative="1" x="0.2987" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-10" connectable="0" parent="0ZUF8YPmFYdYbmGHMxDf-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Step 2:&lt;div&gt;copy slip into&amp;nbsp;&lt;div&gt;shared register&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1233" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-15" edge="1" parent="1" source="0ZUF8YPmFYdYbmGHMxDf-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="0ZUF8YPmFYdYbmGHMxDf-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-17" connectable="0" parent="0ZUF8YPmFYdYbmGHMxDf-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="summary of&amp;nbsp;&lt;div&gt;request: copy of gate&amp;nbsp;&lt;div&gt;maintenance record&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0501" y="3" as="geometry">
+            <mxPoint x="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="destination keeper" vertex="1">
+          <mxGeometry height="60" width="120" x="710" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-16" edge="1" parent="1" source="0ZUF8YPmFYdYbmGHMxDf-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="no">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="970" y="168" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0ZUF8YPmFYdYbmGHMxDf-14" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="step 5:&amp;nbsp;&lt;div&gt;is info missing or wrong?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="101" x="964" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;step 6: East Records is accepting requests.&lt;/div&gt;CK-042 belongs to East Records." vertex="1">
+          <mxGeometry height="80" width="150" x="893" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-24" edge="1" parent="1" source="p_5kWy9PeSE7kNdCEd2V-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p_5kWy9PeSE7kNdCEd2V-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-25" connectable="0" parent="p_5kWy9PeSE7kNdCEd2V-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Step 1:&lt;div&gt;send request Q-241&lt;div&gt;to desk mailbox T-14&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0033" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Requester:&lt;div&gt;Daro Lin&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="97" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-6" edge="1" parent="1" source="p_5kWy9PeSE7kNdCEd2V-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p_5kWy9PeSE7kNdCEd2V-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="510" />
+              <mxPoint x="304.6" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-8" connectable="0" parent="REUjTWELoqqY0bEFmMY0-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 2:&amp;nbsp;&lt;div&gt;copy slip into&lt;div&gt;&amp;nbsp;shared register&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1173" y="-5" as="geometry">
+            <mxPoint x="5" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="0.3097" as="geometry">
+            <Array as="points">
+              <mxPoint x="412" y="471.3" />
+              <mxPoint x="412" y="530" />
+              <mxPoint x="312" y="530" />
+              <mxPoint x="312" y="564" />
+            </Array>
+            <mxPoint x="373.42640687119274" y="471.2842712474619" as="sourcePoint" />
+            <mxPoint x="301.9999999999999" y="564" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-9" connectable="0" parent="REUjTWELoqqY0bEFmMY0-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="row&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;number&amp;nbsp;&lt;/span&gt;&lt;div&gt;identifies&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;entry:&lt;/span&gt;&lt;/div&gt;&lt;div&gt;CK-099&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.5667" y="2" as="geometry">
+            <mxPoint x="56" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-11" edge="1" parent="1" source="p_5kWy9PeSE7kNdCEd2V-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="REUjTWELoqqY0bEFmMY0-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-12" connectable="0" parent="REUjTWELoqqY0bEFmMY0-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 3/10:&lt;div&gt;marks with seal&lt;div&gt;&amp;nbsp;and put into tray&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1305" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-22" edge="1" parent="1" source="p_5kWy9PeSE7kNdCEd2V-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p_5kWy9PeSE7kNdCEd2V-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="644" />
+              <mxPoint x="80" y="644" />
+              <mxPoint x="80" y="452" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-26" connectable="0" parent="REUjTWELoqqY0bEFmMY0-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 6:&amp;nbsp;&lt;div&gt;asks to clarify information&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.4331" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Desk Clerk&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="564" as="geometry" />
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-6" edge="1" parent="1" source="p_5kWy9PeSE7kNdCEd2V-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p_5kWy9PeSE7kNdCEd2V-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="443" />
+              <mxPoint x="470" y="564" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-7" connectable="0" parent="7s8j5RCUzdbhFwTVjiQo-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 9:&lt;div&gt;row&amp;nbsp;&lt;/div&gt;&lt;div&gt;number&lt;/div&gt;&lt;div&gt;identifies entry:&lt;/div&gt;&lt;div&gt;CK-042&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3647" y="1" as="geometry">
+            <mxPoint y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_5kWy9PeSE7kNdCEd2V-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="spreadsheet register" vertex="1">
+          <mxGeometry height="80" width="120" x="287" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-14" edge="1" parent="1" source="REUjTWELoqqY0bEFmMY0-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="REUjTWELoqqY0bEFmMY0-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-15" connectable="0" parent="REUjTWELoqqY0bEFmMY0-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 4:&lt;div&gt;choose&amp;nbsp;&lt;div&gt;destination&lt;/div&gt;&lt;div&gt;from slip:&lt;br&gt;BLANK&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0401" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-8" edge="1" parent="1" source="REUjTWELoqqY0bEFmMY0-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="REUjTWELoqqY0bEFmMY0-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="579" y="500" />
+              <mxPoint x="762" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-12" connectable="0" parent="7s8j5RCUzdbhFwTVjiQo-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 11: choose destination from&lt;div&gt;slip:&lt;/div&gt;&lt;div&gt;East Records&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0042" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="runner" vertex="1">
+          <mxGeometry height="60" width="120" x="489" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-18" edge="1" parent="1" source="REUjTWELoqqY0bEFmMY0-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="REUjTWELoqqY0bEFmMY0-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-19" connectable="0" parent="REUjTWELoqqY0bEFmMY0-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="summary of request:&lt;div&gt;copy of gate&amp;nbsp;&lt;/div&gt;&lt;div&gt;maintenance record&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2188" y="1" as="geometry">
+            <mxPoint x="-17" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="destination keeper" vertex="1">
+          <mxGeometry height="60" width="120" x="702" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-20" edge="1" parent="1" source="REUjTWELoqqY0bEFmMY0-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p_5kWy9PeSE7kNdCEd2V-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-21" connectable="0" parent="REUjTWELoqqY0bEFmMY0-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="yes" vertex="1">
+          <mxGeometry relative="1" x="0.0716" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-13" edge="1" parent="1" source="REUjTWELoqqY0bEFmMY0-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="7s8j5RCUzdbhFwTVjiQo-15">
+          <mxGeometry relative="1" x="-0.1628" as="geometry">
+            <mxPoint x="1022.8095238095236" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-14" connectable="0" parent="7s8j5RCUzdbhFwTVjiQo-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="yes" vertex="1">
+          <mxGeometry relative="1" x="-0.2286" y="4" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-17" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="step 12:&lt;div&gt;is info missing or wrong?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="101" x="962" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-28" edge="1" parent="1" source="p_5kWy9PeSE7kNdCEd2V-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.338;entryY=0.986;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p_5kWy9PeSE7kNdCEd2V-23">
+          <mxGeometry relative="1" x="0.0162" as="geometry">
+            <Array as="points">
+              <mxPoint x="50" y="412" />
+              <mxPoint x="50" y="669" />
+              <mxPoint x="250.6" y="669" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REUjTWELoqqY0bEFmMY0-29" connectable="0" parent="REUjTWELoqqY0bEFmMY0-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 7:&lt;div&gt;resend&lt;div&gt;clarified&lt;/div&gt;&lt;div&gt;info&lt;/div&gt;&lt;/div&gt;&lt;div&gt;reference:&lt;br&gt;Ck-042&lt;/div&gt;&lt;div&gt;destination:&lt;/div&gt;&lt;div&gt;East&lt;/div&gt;&lt;div&gt;Records&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3564" y="-3" as="geometry">
+            <mxPoint x="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-1" edge="1" parent="1" source="p_5kWy9PeSE7kNdCEd2V-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=-0.003;entryY=0.453;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p_5kWy9PeSE7kNdCEd2V-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-2" connectable="0" parent="7s8j5RCUzdbhFwTVjiQo-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="step 8:&lt;div&gt;copy&lt;/div&gt;&lt;div&gt;clarified slip&lt;/div&gt;&lt;div&gt;to register&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1147" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;East Records is accepting requests.&lt;/div&gt;CK-042 belongs to East Records." vertex="1">
+          <mxGeometry height="80" width="150" x="814" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="7s8j5RCUzdbhFwTVjiQo-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;div&gt;N01:&amp;nbsp; As seen in the model, N01 simulates what a successful, complete request looks like when it is run under the current system. One risk that is noticeable is there is no clear, direct point of communication between the desk clerk and the person who reports delivery or return. Another element to this issue is the updates does not consistently name staff member or time according to W09-S01 which adds onto this flaw when the request and desk clerk are left in the dark with no information. The next step in this case would be to create a system with better communication in that area.&amp;nbsp;&lt;/div&gt;&lt;div&gt;E01: The E01 model shows the process of when an incomplete request goes through the current system and then gets corrected and is able to pass through the system successfully to its destination. A risk with a situation like this is the error in the request isn&#39;t noticed until nearly the very end of the process when the request has already passed through the desk clerk. spreadsheet register, and the runner. This could lead to further issues if the spreadsheet register isn&#39;t properly updated according to the fixed data and the staff is confused as to what information is relevant to a certain request. It can complicate the process, requiring a updated system that can help avoid errors quicker.&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="149" width="1010" x="40" y="686" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
