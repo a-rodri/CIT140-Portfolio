@@ -15,3 +15,7 @@
 //Week 6:https://github.com/a-rodri/CIT140-Portfolio/blob/903f3eddeb5081a1c812cca9fa6f7b577c7e5d79/Week06/Artifact/Rodriguez_Alexandra_CIT140-Week06-Starter.drawio.pdf
 
 //Week 7: https://github.com/a-rodri/CIT140-Portfolio/blob/903f3eddeb5081a1c812cca9fa6f7b577c7e5d79/Week07/Artifact/Rodriguez_Alexandra_CIT140_Week07.pdf
+
+//Week 8: https://github.com/a-rodri/CIT140-Portfolio/blob/c55accee713536c508f96df74e1fe6cbb6e9b901/Week08/artifact/_Rodriguez_Alexandra_CIT140_Week08_Portfolio.pdf
+
+//Week 9: 
