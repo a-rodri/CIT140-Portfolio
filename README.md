@@ -20,4 +20,6 @@
 
 //Week 9: https://github.com/a-rodri/CIT140-Portfolio/blob/f8459603643695258be75f776b319268a185fe88/Week%209/Artifact/Rodriguez_Alexandra_CIT140-Week09_Design_Starter.drawio.pdf
 
-//Week 10-11: https://github.com/a-rodri/CIT140-Portfolio/blob/428e975eea95387953e0424a368796da150adcfc/Week%2010-11/Artifact/Rodriguez_Alexandra_CIT140_Design_Review.pdf
+//Week 10-11: https://github.com/a-rodri/CIT140-Portfolio/blob/7497bbd4c3e1f8b18a059bd6b5ae621f6cf7f6ba/Week%2010-11/Artifact/Rodriguez_Alexandra_CIT140_Design_Review.pdf
+
+//First Trial Plan: https://github.com/a-rodri/CIT140-Portfolio/blob/7497bbd4c3e1f8b18a059bd6b5ae621f6cf7f6ba/Rodriguez_Alexandra_First%20Trial%20Plan.pdf
